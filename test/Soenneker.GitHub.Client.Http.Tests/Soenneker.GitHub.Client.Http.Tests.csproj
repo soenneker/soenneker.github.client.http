@@ -18,9 +18,9 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Extensions.HttpClient" Version="11.0.4301" />
+        <PackageReference Include="Soenneker.Extensions.HttpClient" Version="11.0.4311" />
         <PackageReference Include="Soenneker.Utils.Test" Version="11.0.352" />
-        <PackageReference Include="Soenneker.Tests.HostedUnit" Version="11.0.453" />
+        <PackageReference Include="Soenneker.Tests.HostedUnit" Version="11.0.460" />
         <PackageReference Include="TUnit" Version="1.94.1" />
     </ItemGroup>
 
