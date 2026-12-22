@@ -20,13 +20,7 @@ public sealed class GitHubHttpClient : IGitHubHttpClient
     private readonly IConfiguration _config;
     private readonly ILogger<GitHubHttpClient> _logger;
 
-    private static readonly string _prefix = nameof(GitHubHttpClient) + ":" + System.Security.Cryptography.RandomNumberGenerator.GetHexString(16, lowercase: true);
-    private static long _nextId;
-    private readonly string _clientId = string.Create(_prefix.Length + 16, Interlocked.Increment(ref _nextId), static (buffer, id) =>
-    {
-        _prefix.AsSpan().CopyTo(buffer);
-        id.TryFormat(buffer[_prefix.Length..], out _, "x16");
-    });
+    private readonly string _clientId = $"{nameof(GitHubHttpClient)}:{Guid.NewGuid():N}";
     private readonly string _uploadClientId;
 
     public GitHubHttpClient(IHttpClientCache httpClientCache, IConfiguration config, ILogger<GitHubHttpClient> logger)
