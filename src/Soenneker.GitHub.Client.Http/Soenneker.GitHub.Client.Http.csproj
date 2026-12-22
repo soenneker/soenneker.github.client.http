@@ -49,6 +49,6 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.Extensions.Configuration" Version="11.0.926" />
         <PackageReference Include="Soenneker.HttpClients.LoggingHandler" Version="11.0.338" />
-        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2224" />
+        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2225" />
     </ItemGroup>
 </Project>
